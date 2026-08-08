@@ -1,0 +1,6 @@
+--------Registro de Inventario-------------
+Laptop: Precio $2000.0, Stock: 8
+--------Registro de Inventario-------------
+Mouse: Precio $20.0, Stock: 10
+--------Registro de Inventario-------------
+pc gamer: Precio $3000.0, Stock: 5
