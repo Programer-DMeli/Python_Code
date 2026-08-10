@@ -13,12 +13,10 @@ class minstack:
             self.min_stack.append(value)
 
     def get_min(self):
-
         return self.min_stack[-1]
     
 pila = minstack()
 pila.push(5)
 pila.push(7)
-pila.push(8)
 pila.push(3)
 print("El mínimo de la pila es:", pila.get_min())
